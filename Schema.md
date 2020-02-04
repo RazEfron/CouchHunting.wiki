@@ -36,6 +36,8 @@
 | id                    | integer   | not null, primary key     |
 | requestor_id          | integer   | not null, foreign_key     |
 | arrival_date          | date      | not null                  |
-| departure_date        | date      | not null     |
+| departure_date        | date      | not null                  |
 | created_at            | datetime  | not null                  |
 | updated_at            | datetime  | not null                  |
+| guests_num            | integer   | not null                  |
+| message_body          | text      | not null                  |
