@@ -28,9 +28,7 @@
 | home_town             | string    |                                       |
 | occupation            | string    |                                       |
 | education             | string    |                                       |
-| education             | string    |                                       |
 | about me              | string    |                                       |
-| education             | string    |                                       |
 | why_on_couchsurfing   | text      |                                       |
 | favorite_things       | text      |                                       |
 | amazing_thing         | text      | one amazing thing i've done           |
