@@ -33,7 +33,7 @@
 | favorite_things       | text      |                                       |
 | amazing_thing         | text      | one amazing thing i've done           |
 | teach_learn_share     | text      |                                       |
-| profile_pic_url       | string    |                                       |
+| profile_pic_url       | string    | not null                              |
 | spoken_languages      | string    |                                       |
 | learning_languages    | string    |                                       |
 | visited_places        | string    |                                       |
