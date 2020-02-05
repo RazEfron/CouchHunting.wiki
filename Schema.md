@@ -11,12 +11,38 @@
 | email                 | string    | not null, unique          |
 | password_digest       | string    | not null                  |
 | session_token         | string    | not null, indexed, unique |
-| profile_pic_url       | string    | not null                  |
-| hosting_status        | string    | not null                  |
-| location              | string    |                           |
-| about_me              | text      |                           |
+| date_of_birth         | date      | not null                  |
+| Gender                | string    | not null                  |
+| location              | string    | not null                  |
 | created_at            | datetime  | not null                  |
 | updated_at            | datetime  | not null                  |
+
+
+## profile
+
+| column name           | data type | details                               |
+|-----------------------|-----------|---------------------------------------|
+| id                    | integer   | not null, primary key                 |
+| hosting status        | string    | not null default not accepting guests |
+| home_town             | string    |                                       |
+| occupation            | string    |                                       |
+| education             | string    |                                       |
+| education             | string    |                                       |
+| about me              | string    |                                       |
+| education             | string    |                                       |
+| why_on_couchsurfing   | text      |                                       |
+| favorite_things       | text      |                                       |
+| amazing_thing         | text      | one amazing thing i've done           |
+| teach_learn_share     | text      |                                       |
+| profile_pic_url       | string    |                                       |
+
+
+
+
+
+
+
+
 
 ## references
 
