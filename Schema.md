@@ -23,6 +23,7 @@
 | column name           | data type | details                               |
 |-----------------------|-----------|---------------------------------------|
 | id                    | integer   | not null, primary key                 |
+| user_id               | integer   | not null, foreign key                 |
 | hosting status        | string    | not null default not accepting guests |
 | home_town             | string    |                                       |
 | occupation            | string    |                                       |
@@ -35,13 +36,39 @@
 | amazing_thing         | text      | one amazing thing i've done           |
 | teach_learn_share     | text      |                                       |
 | profile_pic_url       | string    |                                       |
+| spoken_languages      | string    |                                       |
+| learning_languages    | string    |                                       |
+| visited_places        | string    |                                       |
+| lived_places          | string    |                                       |
+| interests             | string    |                                       |
+| created_at            | datetime  | not null                              |
+| updated_at            | datetime  | not null                              |
 
+## my_home
 
-
-
-
-
-
+| column name           | data type | details                   |
+|-----------------------|-----------|---------------------------|
+| id                    | integer   | not null, primary key     |
+| owner_id              | integer   | not null, foreign_key     |
+| sunday                | boolean   | available weekdays to host|
+| monday                | boolean   | available weekdays to host|
+| tuesday               | boolean   | available weekdays to host|
+| wednesday             | boolean   | available weekdays to host|
+| thursday              | boolean   | available weekdays to host|
+| friday                | boolean   | available weekdays to host|
+| saturday              | boolean   | available weekdays to host|
+| max_guest_num         | integer   |                           |
+| last_minute_ok        | boolean   | request preferences       |
+| multiple_groups_ok    | boolean   | request preferences       |
+| preferred_gender_guest| string    |                           |
+| kid_friendly          | bollean   |children, pets, smoking    |
+| pet_friendly          | bollean   |children, pets, smoking    |
+| smoking_allowed       | bollean   |children, pets, smoking    |
+| sleeping_arrangments  | string    |                           |
+| arrangment_descript   | text      |                           |
+| roomate_situation     | text      |                           |
+| created_at            | datetime  | not null                  |
+| updated_at            | datetime  | not null                  |
 
 
 ## references
