@@ -77,6 +77,7 @@
 |-----------------------|-----------|---------------------------|
 | id                    | integer   | not null, primary key     |
 | author_id             | integer   | not null, foreign_key     |
+| profile_id            | integer   | not null, foreign_key     |
 | recommended           | boolean   | not null                  |
 | body                  | text      | not null, primary key     |
 | created_at            | datetime  | not null                  |
@@ -88,6 +89,7 @@
 |-----------------------|-----------|---------------------------|
 | id                    | integer   | not null, primary key     |
 | requestor_id          | integer   | not null, foreign_key     |
+| profile_id            | integer   | not null, foreign_key     |
 | arrival_date          | date      | not null                  |
 | departure_date        | date      | not null                  |
 | created_at            | datetime  | not null                  |
