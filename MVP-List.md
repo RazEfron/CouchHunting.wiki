@@ -3,7 +3,7 @@ Couchsurfing is an app that allows people to host or be hosted, or just meet up 
 1. Hosting on Heroku (02/10/2020)
 
 2. New account creation, login, and guest/demo login (02/11/2020, 2 days)
-  * Users can sign up, sign in, log out
+   * Users can sign up, sign in, log out
        * Users can use a demo login to try the site
  * Users can't use any features without logging in
 
