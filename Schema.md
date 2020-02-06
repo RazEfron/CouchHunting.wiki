@@ -6,6 +6,8 @@
 | column name           | data type | details                   |
 |-----------------------|-----------|---------------------------|
 | id                    | integer   | not null, primary key     |
+| profile_id            | integer   | not null, foreign key     |
+| home_id               | integer   | not null, foreign key     |
 | first_name            | string    | not null                  |
 | last_name             | string    | not null                  |
 | email                 | string    | not null, unique          |
@@ -18,7 +20,7 @@
 | updated_at            | datetime  | not null                  |
 
 
-## profile
+## profiles
 
 | column name           | data type | details                               |
 |-----------------------|-----------|---------------------------------------|
@@ -42,7 +44,7 @@
 | created_at            | datetime  | not null                              |
 | updated_at            | datetime  | not null                              |
 
-## my_home
+## homes
 
 | column name           | data type | details                   |
 |-----------------------|-----------|---------------------------|
