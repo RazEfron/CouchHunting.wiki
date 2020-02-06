@@ -13,9 +13,12 @@ Couchsurfing is an app that allows people to host or be hosted, or just meet up 
 4. Location search (02/15/2020, 2 days)
    * Logged in users can look up hosts by location
    * Logged in users can look up people to host by location
+   * users can view profile pages of hosts with info on their location
 
 5. Bookings (02/17/2020, 2 days)
    * Users can sent booking requests to other users
+   * hosts can confirm or decline bookings
+   * guests can view their bookings
 
 6. References (02/19/2020, 2 days)
    * Users can write references on other users profiles
