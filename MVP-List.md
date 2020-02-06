@@ -1,24 +1,24 @@
 Couchsurfing is an app that allows people to host or be hosted, or just meet up with people from all around the world for free.
 
-1. Hosting on Heroku
+1. Hosting on Heroku (02/10/2020)
 
-2. New account creation, login, and guest/demo login 
+2. New account creation, login, and guest/demo login (02/11/2020, 2 days)
 Users can sign up, sign in, log out
 Users can use a demo login to try the site
 Users can't use any features without logging in
 
-3. User profile with option to host home
+3. User profile with option to host home (02/13/2020, 2 days)
 Logged in users can create and edit a profile
 
-4. Location search
+4. Location search (02/15/2020, 2 days)
 Logged in users can look up hosts by location
 Logged in users can look up people to host by location
 
-5. Bookings
+5. Bookings (02/17/2020, 2 days)
 Users can sent booking requests to other users
 
-6. References
+6. References (02/19/2020, 2 days)
 Users can write references on other users profiles
 Users can reply to references on their profile
 
-7. Production README (04/13/2018, 0.5 days)
+7. Production README (02/20/2020, 2 days)
