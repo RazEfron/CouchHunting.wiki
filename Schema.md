@@ -3,21 +3,21 @@
 
 ## users
 
-| column name           | data type | details                   |
-|-----------------------|-----------|---------------------------|
-| id                    | integer   | not null, primary key     |
-| profile_id            | integer   | not null, foreign key     |
-| home_id               | integer   | not null, foreign key     |
-| first_name            | string    | not null                  |
-| last_name             | string    | not null                  |
-| email                 | string    | not null, unique          |
-| password_digest       | string    | not null                  |
-| session_token         | string    | not null, indexed, unique |
-| date_of_birth         | date      | not null                  |
-| Gender                | string    | not null                  |
-| location              | string    | not null                  |
-| created_at            | datetime  | not null                  |
-| updated_at            | datetime  | not null                  |
+| column name           | data type | details                            |
+|-----------------------|-----------|------------------------------------|
+| id                    | integer   | not null, primary key              |
+| profile_id            | integer   | not null, foreign key, indexed     |
+| home_id               | integer   | not null, foreign key, indexed     |
+| location_id           | integer   | not null, foreign key, indexed     |
+| first_name            | string    | not null                           |
+| last_name             | string    | not null                           |
+| email                 | string    | not null, unique                   |
+| password_digest       | string    | not null                           |
+| session_token         | string    | not null, indexed, unique          |
+| date_of_birth         | date      | not null                           |
+| Gender                | string    | not null                           |
+| created_at            | datetime  | not null                           |
+| updated_at            | datetime  | not null                           |
 
 
 ## profiles
@@ -25,7 +25,7 @@
 | column name           | data type | details                               |
 |-----------------------|-----------|---------------------------------------|
 | id                    | integer   | not null, primary key                 |
-| user_id               | integer   | not null, foreign key                 |
+| user_id               | integer   | not null, foreign key, indexed        |
 | hosting status        | string    | not null default not accepting guests |
 | home_town             | string    |                                       |
 | occupation            | string    |                                       |
@@ -96,3 +96,19 @@
 | updated_at            | datetime  | not null                  |
 | guests_num            | integer   | not null                  |
 | message_body          | text      | not null                  |
+| approved_declined     | string    | not null                  |
+
+## locations
+
+| column name           | data type | details                   |
+|-----------------------|-----------|---------------------------|
+| id                    | integer   | not null, primary key     |
+| requestor_id          | integer   | not null, foreign_key     |
+| profile_id            | integer   | not null, foreign_key     |
+| arrival_date          | date      | not null                  |
+| departure_date        | date      | not null                  |
+| created_at            | datetime  | not null                  |
+| updated_at            | datetime  | not null                  |
+| guests_num            | integer   | not null                  |
+| message_body          | text      | not null                  |
+
