@@ -8,17 +8,17 @@ Couchsurfing is an app that allows people to host or be hosted, or just meet up 
    * Users can't use any features without logging in
 
 3. User profile with option to host home (02/13/2020, 2 days)
-* Logged in users can create and edit a profile
+   * Logged in users can create and edit a profile
 
 4. Location search (02/15/2020, 2 days)
-* Logged in users can look up hosts by location
-* Logged in users can look up people to host by location
+   * Logged in users can look up hosts by location
+   * Logged in users can look up people to host by location
 
 5. Bookings (02/17/2020, 2 days)
-* Users can sent booking requests to other users
+   * Users can sent booking requests to other users
 
 6. References (02/19/2020, 2 days)
-* Users can write references on other users profiles
-* Users can reply to references on their profile
+   * Users can write references on other users profiles
+   * Users can reply to references on their profile
 
 7. Production README (02/20/2020, 2 days)
