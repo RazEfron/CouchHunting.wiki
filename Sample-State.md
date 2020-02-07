@@ -92,7 +92,8 @@
         "recommended": "true",
         "body": "I had the best time with Raz!"
      }
-  },
+   }
+ },
   errors: {
     login: ["Password can't be blank"]
   },
