@@ -25,4 +25,9 @@ Couchsurfing is an app that allows people to host or be hosted, or just meet up 
    * Users can reply to references on their profile
    * users can only leave a reference for someone they stayed with/hosted them
 
-7. Production README (02/20/2020, 2 days)
+7.chat (bonus)
+  * upon confirmation or declining a chat room is created between host and traveler
+  * use action cable to send real time messages
+  * users can only access their own chat rooms
+
+8. Production README (02/20/2020, 2 days)
