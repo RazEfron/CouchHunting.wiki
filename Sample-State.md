@@ -18,8 +18,8 @@
         "last_name": "Talmon",
         "date_of_birth": "1994-10-23T04:00:00.000Z",
         "Gender": "female",
-        "location_id": "2"
-        "profile_id": "2"
+        "location_id": "2",
+        "profile_id": "2",
         "home_id": "2"
       }
     },
@@ -33,7 +33,7 @@
         "about_me": "I'm from Israel, I'm a vegan cook...",
         "profile_pic_url": "https://www.couchsurfing.com/people/raz-efron-1",
         "spoken_languages": "[Hebrew, English]",
-        "interests": "cooking, dancing, hiking, biking"
+        "interests": "cooking, dancing, hiking, biking",
         "references_ids": "[1,2,3]"
       }
     },
@@ -48,8 +48,8 @@
         "kid_friendly": true,
         "pet_friendly": false,
         "smoking_allowed": false,
-        "sleeping_arrangments": "private room"
-        "available_dates": "?????"
+        "sleeping_arrangments": "private room",
+        "available_dates": "?????",
         "booking_ids": "[1,2,3]"
       }
     },
