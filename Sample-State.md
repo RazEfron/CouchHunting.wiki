@@ -8,7 +8,9 @@
         "last_name": "Efron",
         "date_of_birth": "1994-02-05T05:00:00.000Z",
         "Gender": "other",
-        "location": "New York"
+        "location_id": "1"
+        "profile_id": "1"
+        "home_id": "1"
       },
       "2": {
         "id": "2",
@@ -16,7 +18,9 @@
         "last_name": "Talmon",
         "date_of_birth": "1994-10-23T04:00:00.000Z",
         "Gender": "female",
-        "location": "Tel-Aviv"
+        "location_id": "2"
+        "profile_id": "2"
+        "home_id": "2"
       }
     },
     "profiles": {
@@ -26,31 +30,17 @@
         "hosting": "not accepting guests",
         "home_town": "Jerusalem",
         "occupation": "software engineer",
-        "education": "high school",
         "about_me": "I'm from Israel, I'm a vegan cook...",
-        "why_on_couchsurfing": "to make friends and learn new things",
-        "favorite_things": "snow flakes that fall on my nose and eyelashes",
-        "amazing_thing": "I climbed a really tall mountain",
-        "teach_learn_share": "cooking, hebrew",
         "profile_pic_url": "https://www.couchsurfing.com/people/raz-efron-1",
         "spoken_languages": "[Hebrew, English]",
-        "Learning_languges": "[Spanish, Arabic]",
-        "places_visited": "[Jordan, Thailnad, Nepal, India]",
-        "places_lived_in": "[Israel, Poland, USA]",
-        "interests": "[cooking, dancing, hiking, biking]"
+        "interests": "cooking, dancing, hiking, biking"
+        "references_ids": "[1,2,3]"
       }
     },
-    "my_home": {
+    "homes": {
       "1": {
         "id": "1",
         "owner_id": "1",
-        "sunday": false,
-        "monday": false,
-        "tuesday": false,
-        "wednesday": true,
-        "thursday": true,
-        "friday": false,
-        "saturday": false,
         "max_guest_num": "3",
         "last_minute_ok": true,
         "multiple_groups_ok": false,
@@ -58,11 +48,56 @@
         "kid_friendly": true,
         "pet_friendly": false,
         "smoking_allowed": false,
-        "sleeping_arrangments": "private room",
-        "arrangment_descript": "nice small guest room with a pool out couch",
-        "roomate_situation": "no roomates"
+        "sleeping_arrangments": "private room"
+        "available_dates": "?????"
+        "booking_ids": "[1,2,3]"
+      }
+    },
+    "locations": {
+      "1": {
+        "id": "1",
+        "city": "New York",
+        "country": "USA",
+      },
+      "2": {
+        "id": "2",
+        "city": "Jerusalem",
+        "country": "Israel/Palestine",
+      }
+    },
+    "bookings": {
+      "1": {
+        "guest_id": "1",
+        "home_id": "2",
+        "start_date": "05/02/2020",
+        "end_date": "15/02/2020"
+      },
+      "2": {
+        "guest_id": "2",
+        "home_id": "1",
+        "start_date": "16/02/2020",
+        "end_date": "22/02/2020"
       }
     }
-  }
+  },
+  "references": {
+      "1": {
+        "author_id": "1",
+        "profile_id": "2",
+        "recommended ": "true",
+        "body": "I would recommend staying with Tamar anytime"
+      },
+      "2": {
+        "author_id": "2",
+        "profile_id": "1",
+        "recommended": "true",
+        "body": "I had the best time with Raz!"
+     }
+  },
+  errors: {
+    login: ["Password can't be blank"]
+  },
+  session: { currentUserId: 2 }
+ }
 }
 ```
