@@ -1,7 +1,7 @@
 Welcome to the CouchHunting wiki!
 
 
-# couchHunting Design Documents
+# CouchHunting Design Documents
 * [MVP List](https://github.com/RazEfron/couchHunting/wiki/MVP-List)
 * [Schema](https://github.com/RazEfron/couchHunting/wiki/Schema)
 * [Sample State](https://github.com/RazEfron/couchHunting/wiki/Sample-State)
