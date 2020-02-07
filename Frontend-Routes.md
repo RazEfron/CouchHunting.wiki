@@ -31,3 +31,11 @@ The following routes, defined in App, will render components between NavBar and 
   * profileForm
 * /users/:userId/edit/home
   * homeForm
+* search/hosts
+  * searchForm
+  * hostsIndex
+* search/travelers
+  * searchForm
+  * travelersIndex
+* /inbox
+  * refrencesComponent
