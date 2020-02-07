@@ -19,6 +19,10 @@
 | created_at            | datetime  | not null                           |
 | updated_at            | datetime  | not null                           |
 
+* profile_id references profiles
+* home_id references homes
+* location_id references locations
+
 
 ## profiles
 
@@ -27,22 +31,16 @@
 | id                    | integer   | not null, primary key                 |
 | user_id               | integer   | not null, foreign key, indexed        |
 | hosting status        | string    | not null default not accepting guests |
-| home_town             | string    |                                       |
-| occupation            | string    |                                       |
-| education             | string    |                                       |
-| about me              | string    |                                       |
-| why_on_couchsurfing   | text      |                                       |
-| favorite_things       | text      |                                       |
-| amazing_thing         | text      | one amazing thing i've done           |
-| teach_learn_share     | text      |                                       |
+| home_town             | string    | not null                              |
+| occupation            | string    | not null                              |
+| about me              | string    | not null                              |
 | profile_pic_url       | string    | not null                              |
-| spoken_languages      | string    |                                       |
-| learning_languages    | string    |                                       |
-| visited_places        | string    |                                       |
-| lived_places          | string    |                                       |
-| interests             | string    |                                       |
+| spoken_languages      | string    | not null                              |
+| interests             | string    | not null                              |
 | created_at            | datetime  | not null                              |
 | updated_at            | datetime  | not null                              |
+
+* user_id references users
 
 ## homes
 
@@ -50,26 +48,17 @@
 |-----------------------|-----------|---------------------------|
 | id                    | integer   | not null, primary key     |
 | owner_id              | integer   | not null, foreign_key     |
-| sunday                | boolean   | available weekdays to host|
-| monday                | boolean   | available weekdays to host|
-| tuesday               | boolean   | available weekdays to host|
-| wednesday             | boolean   | available weekdays to host|
-| thursday              | boolean   | available weekdays to host|
-| friday                | boolean   | available weekdays to host|
-| saturday              | boolean   | available weekdays to host|
 | max_guest_num         | integer   |                           |
 | last_minute_ok        | boolean   | request preferences       |
-| multiple_groups_ok    | boolean   | request preferences       |
-| preferred_gender_guest| string    |                           |
-| kid_friendly          | bollean   |children, pets, smoking    |
-| pet_friendly          | bollean   |children, pets, smoking    |
-| smoking_allowed       | bollean   |children, pets, smoking    |
-| sleeping_arrangments  | string    |                           |
-| arrangment_descript   | text      |                           |
-| roomate_situation     | text      |                           |
+| kid_friendly          | bollean   | children, pets, smoking   |
+| pet_friendly          | bollean   | children, pets, smoking   |
+| smoking_allowed       | bollean   | children, pets, smoking   |
+| sleeping_arrangments  | string    | not null                  |
+| available_dates       | date      | not null                  |                      
 | created_at            | datetime  | not null                  |
 | updated_at            | datetime  | not null                  |
 
+* owner_id references users
 
 ## references
 
@@ -83,13 +72,16 @@
 | created_at            | datetime  | not null                  |
 | updated_at            | datetime  | not null                  |
 
+* author_id references users
+* profile_id references profiles
+
 ## requests
 
 | column name           | data type | details                   |
 |-----------------------|-----------|---------------------------|
 | id                    | integer   | not null, primary key     |
 | requestor_id          | integer   | not null, foreign_key     |
-| profile_id            | integer   | not null, foreign_key     |
+| home_id               | integer   | not null, foreign_key     |
 | arrival_date          | date      | not null                  |
 | departure_date        | date      | not null                  |
 | created_at            | datetime  | not null                  |
@@ -98,17 +90,15 @@
 | message_body          | text      | not null                  |
 | approved_declined     | string    | not null                  |
 
+* requestor_id references profiles
+* home_id references homes
+
 ## locations
 
 | column name           | data type | details                   |
 |-----------------------|-----------|---------------------------|
 | id                    | integer   | not null, primary key     |
-| requestor_id          | integer   | not null, foreign_key     |
-| profile_id            | integer   | not null, foreign_key     |
-| arrival_date          | date      | not null                  |
-| departure_date        | date      | not null                  |
-| created_at            | datetime  | not null                  |
-| updated_at            | datetime  | not null                  |
-| guests_num            | integer   | not null                  |
-| message_body          | text      | not null                  |
+| city                  | string    | not null                  |
+| country               | string    | not null                  |
+
 
