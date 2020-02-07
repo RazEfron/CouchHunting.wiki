@@ -6,8 +6,6 @@
 | column name           | data type | details                            |
 |-----------------------|-----------|------------------------------------|
 | id                    | integer   | not null, primary key              |
-| profile_id            | integer   | not null, foreign key, indexed     |
-| home_id               | integer   | not null, foreign key, indexed     |
 | location_id           | integer   | not null, foreign key, indexed     |
 | first_name            | string    | not null                           |
 | last_name             | string    | not null                           |
@@ -53,9 +51,7 @@
 | kid_friendly          | bollean   | children, pets, smoking   |
 | pet_friendly          | bollean   | children, pets, smoking   |
 | smoking_allowed       | bollean   | children, pets, smoking   |
-| sleeping_arrangments  | string    | not null                  |
-| availability_start    | date      | not null                  |
-| availability_end      | date      | not null                  |                      
+| sleeping_arrangments  | string    | not null                  |                    
 | created_at            | datetime  | not null                  |
 | updated_at            | datetime  | not null                  |
 
