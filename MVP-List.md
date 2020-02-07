@@ -4,7 +4,7 @@ Couchsurfing is an app that allows people to host or be hosted, or just meet up 
 
 2. New account creation, login, and guest/demo login (02/11/2020, 2 days)
    * Users can sign up, sign in, log out
-   * Users can use a demo login to try the site
+   * Users can use a demo login to try the site both as travelers and hosts
    * Users can't use any features without logging in
 
 3. User profile with option to host home (02/13/2020, 2 days)
