@@ -9,8 +9,8 @@
         "date_of_birth": "1994-02-05T05:00:00.000Z",
         "Gender": "other",
         "location_id": "1"
-        "profile_id": "1"
-        "home_id": "1"
+        "profile_id" : "1"
+        "home_id" : "1"
       },
       "2": {
         "id": "2",
