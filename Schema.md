@@ -54,7 +54,8 @@
 | pet_friendly          | bollean   | children, pets, smoking   |
 | smoking_allowed       | bollean   | children, pets, smoking   |
 | sleeping_arrangments  | string    | not null                  |
-| available_dates       | date      | not null  ??????          |                      
+| availability_start    | date      | not null                  |
+| availability_end      | date      | not null                  |                      
 | created_at            | datetime  | not null                  |
 | updated_at            | datetime  | not null                  |
 
