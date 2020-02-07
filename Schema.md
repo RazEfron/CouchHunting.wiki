@@ -54,7 +54,7 @@
 | pet_friendly          | bollean   | children, pets, smoking   |
 | smoking_allowed       | bollean   | children, pets, smoking   |
 | sleeping_arrangments  | string    | not null                  |
-| available_dates       | date      | not null                  |                      
+| available_dates       | date      | not null  ??????          |                      
 | created_at            | datetime  | not null                  |
 | updated_at            | datetime  | not null                  |
 
@@ -92,6 +92,17 @@
 
 * requestor_id references profiles
 * home_id references homes
+
+## bookings
+
+| column name           | data type | details                   |
+|-----------------------|-----------|---------------------------|
+| id                    | integer   | not null, primary key     |
+| guest_id              | integer   | not null, foreign key     |
+| home_id               | integer   | not null, foreign key     |
+| start_date            | date      | not null                  |
+| end_date              | date      | not null                  |
+
 
 ## locations
 
