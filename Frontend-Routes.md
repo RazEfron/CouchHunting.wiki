@@ -1,9 +1,33 @@
 * Root
   * App
     * NavBar
+      * search bar
+      * nav links
     * (main component goes here)
     * Footer
 
 The following routes, defined in App, will render components between NavBar and Footer.
 
 * /
+  * Splash
+* /signup
+  * SignUpForm
+* /login
+  * SessionForm
+* /dashboard
+  * sidebar
+    * ProfilePreview
+  * main
+* /users/:userId
+  * profileComponent
+* /users/:userId/home
+  * homeComponent
+* /users/:userId/photos
+  * photosProfileComponent
+* /users/:userId/references
+  * referencesComponentsIndex
+    * referencesComponentItem
+* /users/:userId/edit/about
+  * profileForm
+* /users/:userId/edit/home
+  * homeForm
