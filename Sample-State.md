@@ -49,8 +49,6 @@
         "pet_friendly": false,
         "smoking_allowed": false,
         "sleeping_arrangements": "private room",
-        "availability_start": "03/03/2020",
-        "availability_end": "23/03/2020",
         "booking_ids": "[1,2,3]"
       }
     },
