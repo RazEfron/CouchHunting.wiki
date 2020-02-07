@@ -1,4 +1,3 @@
-```json
 {
   "entities": {
     "users": {
@@ -101,4 +100,3 @@
   session: { currentUserId: 2 }
  }
 }
-```
