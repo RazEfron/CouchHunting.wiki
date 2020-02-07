@@ -1,10 +1,9 @@
-Welcome to the CouchSurfing wiki!
+Welcome to the CouchHunting wiki!
 
 
-# Lagerd Design Documents
-[Lagerd Live](https://lagerd.herokuapp.com/)
+# couchHunting Design Documents
 * [MVP List](https://github.com/RazEfron/couchHunting/wiki/MVP-List)
 * [Schema](https://github.com/RazEfron/couchHunting/wiki/Schema)
 * [Sample State](https://github.com/RazEfron/couchHunting/wiki/Sample-State)
 * [Front End Routes and Components](https://github.com/RazEfron/couchHunting/wiki/Frontend-Routes)
-* [Backend Routes](google.com)
+* [Backend Routes](https://github.com/RazEfron/couchHunting/wiki/backend-routes)
