@@ -11,8 +11,10 @@ The following routes, defined in App, will render components between NavBar and 
 * /
   * Splash
 * /signup
-  * SignUpForm
+  * SignupForm
   * SessionForm
+* /signupextra
+  * signupExtraForm
 * /dashboard
   * sidebar
     * ProfilePreview
