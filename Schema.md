@@ -9,11 +9,11 @@
 | location_id           | integer   | not null, foreign key, indexed     |
 | first_name            | string    | not null                           |
 | last_name             | string    | not null                           |
-| email                 | string    | not null, unique                   |
+| email                 | string    | not null, indexed, unique          |
 | password_digest       | string    | not null                           |
 | session_token         | string    | not null, indexed, unique          |
 | date_of_birth         | date      | not null                           |
-| Gender                | string    | not null                           |
+| gender                | string    | not null                           |
 | created_at            | datetime  | not null                           |
 | updated_at            | datetime  | not null                           |
 
