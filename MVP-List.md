@@ -23,5 +23,6 @@ Couchsurfing is an app that allows people to host or be hosted, or just meet up 
 6. References (02/19/2020, 2 days)
    * Users can write references on other users profiles
    * Users can reply to references on their profile
+   * users can only leave a reference for someone they stayed with/hosted them
 
 7. Production README (02/20/2020, 2 days)
