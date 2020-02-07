@@ -1,4 +1,4 @@
-```
+```json
 {
   "entities": {
     "users": {
@@ -95,10 +95,10 @@
      }
    }
  },
-  errors: {
-    login: ["Password can't be blank"]
+  "errors": {
+    "login": ["Password can't be blank"]
   },
-  session: { currentUserId: 2 }
+  "session": { currentUserId: 2 }
  }
 }
 ```
