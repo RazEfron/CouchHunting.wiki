@@ -10,33 +10,30 @@ The following routes, defined in App, will render components between NavBar and 
 
 * /
   * Splash
-* /signup
+* /signup (auth)
   * SignupForm
   * SessionForm
-* /signupextra
+* /signupextra (auth)
   * signupExtraForm
-* /dashboard
+* /dashboard (protected)
   * sidebar
     * ProfilePreview
   * main
-* /users/:userId
+* /users/:userId (protected)
   * profileComponent
-* /users/:userId/home
+* /users/:userId/home (protected)
   * homeComponent
-* /users/:userId/photos
+* /users/:userId/photos (protected)
   * photosProfileComponent
-* /users/:userId/references
+* /users/:userId/references (protected)
   * referencesComponentsIndex
     * referencesComponentItem
-* /users/:userId/edit/about
+* /users/:userId/edit/about (protected)
   * profileForm
-* /users/:userId/edit/home
+* /users/:userId/edit/home (protected)
   * homeForm
-* search/hosts
+* search/hosts (protected)
   * searchForm
   * hostsIndex
-* search/travelers
-  * searchForm
-  * travelersIndex
-* /inbox
+* /inbox (protected)
   * refrencesComponent
