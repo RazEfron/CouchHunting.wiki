@@ -1,8 +1,11 @@
 * Root
   * App
-    * NavBar
+    * NavBar (protected)
       * search bar
       * nav links
+    * NavBar (auth)
+      * join/login buttons
+      * SessionForm
     * (main component goes here)
     * Footer
 
@@ -21,19 +24,20 @@ The following routes, defined in App, will render components between NavBar and 
   * main
 * /users/:userId (protected)
   * profileComponent
-* /users/:userId/home (protected)
-  * homeComponent
-* /users/:userId/photos (protected)
-  * photosProfileComponent
-* /users/:userId/references (protected)
-  * referencesComponentsIndex
-    * referencesComponentItem
-* /users/:userId/edit/about (protected)
+  * StatusComponent
+  * SecondaryNav onclick handlers will determine which of the below components to render:
+    * AboutComponent
+    * HomeComponent
+    * PhotoIndex 
+      * PhotoItem
+    * ReferenceIndex 
+      * ReferenceItem
+* /users/:userId/edit/ (protected)
   * profileForm
-* /users/:userId/edit/home (protected)
   * homeForm
 * search/hosts (protected)
   * searchForm
   * hostsIndex
 * /inbox (protected)
-  * refrencesComponent
+  * requestsComponent
+    * requestItem
