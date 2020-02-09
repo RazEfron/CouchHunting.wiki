@@ -12,7 +12,6 @@ Couchsurfing is an app that allows people to host or be hosted, or just meet up 
 
 4. Location search (02/15/2020, 2 days)
    * Logged in users can look up hosts by location
-   * Logged in users can look up people to host by location
    * users can view profile pages of hosts with info on their location
 
 5. Bookings (02/17/2020, 2 days)
@@ -29,5 +28,9 @@ Couchsurfing is an app that allows people to host or be hosted, or just meet up 
   * upon confirmation or declining a chat room is created between host and traveler
   * use action cable to send real time messages
   * users can only access their own chat rooms
+
+8.search by travelers (bonus)
+  * users can plan trips
+  * users who plan trips can be searched as travelers
 
 8. Production README (02/20/2020, 2 days)
