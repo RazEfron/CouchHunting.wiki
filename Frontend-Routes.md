@@ -38,6 +38,7 @@ The following routes, defined in App, will render components between NavBar and 
 * search/hosts (protected)
   * searchForm
   * hostsIndex
-* /inbox (protected)
-  * requestsComponent
-    * requestItem
+* /chat (protected)
+  * /chat/:chatRoomId (protected)
+* /bookings (protected)
+  * /bookings/bookingId
