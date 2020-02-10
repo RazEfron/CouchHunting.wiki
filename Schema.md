@@ -6,20 +6,16 @@
 | column name           | data type | details                            |
 |-----------------------|-----------|------------------------------------|
 | id                    | integer   | not null, primary key              |
-| location_id           | integer   | not null, foreign key, indexed     |
 | first_name            | string    | not null                           |
 | last_name             | string    | not null                           |
 | email                 | string    | not null, indexed, unique          |
 | password_digest       | string    | not null                           |
 | session_token         | string    | not null, indexed, unique          |
-| date_of_birth         | date      | not null                           |
-| gender                | string    | not null                           |
 | created_at            | datetime  | not null                           |
 | updated_at            | datetime  | not null                           |
 
 * profile_id references profiles
 * home_id references homes
-* location_id references locations
 
 
 ## profiles
@@ -28,8 +24,11 @@
 |-----------------------|-----------|---------------------------------------|
 | id                    | integer   | not null, primary key                 |
 | user_id               | integer   | not null, foreign key, indexed        |
+| location_id           | integer   | not null, foreign key, indexed        |
 | hosting status        | string    | not null default not accepting guests |
 | home_town             | string    | not null                              |
+| date_of_birth         | date      | not null                              |
+| gender                | string    | not null                              |
 | occupation            | string    | not null                              |
 | about me              | string    | not null                              |
 | profile_pic_url       | string    | not null                              |
@@ -39,6 +38,8 @@
 | updated_at            | datetime  | not null                              |
 
 * user_id references users
+* location_id references locations
+
 
 ## homes
 
