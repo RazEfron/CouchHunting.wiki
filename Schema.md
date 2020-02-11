@@ -29,11 +29,11 @@
 | home_town             | string    | not null                              |
 | date_of_birth         | date      | not null                              |
 | gender                | string    | not null                              |
-| occupation            | string    | not null                              |
-| about me              | string    | not null                              |
-| profile_pic_url       | string    | not null                              |
-| spoken_languages      | string    | not null                              |
-| interests             | string    | not null                              |
+| occupation            | string    |                                       |
+| about me              | string    |                                       |
+| profile_pic_url       | string    | not null, default template            |
+| spoken_languages      | string    |                                       |
+| interests             | string    |                                       |
 | created_at            | datetime  | not null                              |
 | updated_at            | datetime  | not null                              |
 
