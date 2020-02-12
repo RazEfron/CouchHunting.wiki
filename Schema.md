@@ -31,7 +31,7 @@
 | gender                | string    | not null                              |
 | occupation            | string    |                                       |
 | about me              | string    |                                       |
-| profile_pic_url       | string    | not null, default template            |
+| profile_pic_url       | string    |                                       |
 | spoken_languages      | string    |                                       |
 | interests             | string    |                                       |
 | created_at            | datetime  | not null                              |
