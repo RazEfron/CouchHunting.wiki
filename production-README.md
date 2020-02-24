@@ -13,4 +13,4 @@ Couch Hunting is a website that connects travelers from around the world. It off
 
 ## features
 ### Two step registration
-<img src="https://couch-hunting-seed.s3.amazonaws.com/login.png">
+<img src="https://couch-hunting-seed.s3.amazonaws.com/loginPage.png"/>
